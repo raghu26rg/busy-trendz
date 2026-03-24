@@ -1,0 +1,10 @@
+frontend/node_modules/
+frontend/dist/
+backend/target/
+
+.idea/
+.vscode/
+
+frontend/.env
+backend/src/main/resources/application.properties
+
